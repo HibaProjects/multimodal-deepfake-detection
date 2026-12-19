@@ -1,0 +1,7 @@
+*.pth
+__pycache__/
+*.pyc
+.vscode/
+processed_features_chunks/
+favc_test/
+*.zip
