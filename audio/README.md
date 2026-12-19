@@ -20,7 +20,7 @@ Elle ne regarde pas l'image : la partie vidéo est développée à part, et les 
 Ordre de lecture conseillé : ce fichier, puis `training/`, puis `backend/README.md`.
 
 ## Démarrage rapide (backend)
-1. Télécharger `best_forasv_favc.pth` (environ 377 Mo) : *lien Drive à compléter*. Le placer dans `backend/`.
+1. Télécharger `best_forasv_favc.pth` (environ 377 Mo) : *https://drive.google.com/drive/folders/1f9fbENSJBB_2H8SCyAsZTDZJVB1KRJK0?usp=sharing*. Le placer dans `backend/`.
 2. Installer et lancer, depuis `backend/` :
    ```
    pip install -r requirements.txt
@@ -81,5 +81,3 @@ Effet de FakeAVCeleb : sur son test, le modèle entraîné sans lui obtenait AUC
 - Mesurer les performances sur un vrai jeu de vidéos hors dataset, plus grand.
 - Fusion avec le modèle vidéo : au niveau des verdicts (en place) ou des caractéristiques internes (non réalisée).
 
-## Équipe
-*À compléter.*

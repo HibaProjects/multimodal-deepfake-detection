@@ -15,7 +15,7 @@ ffmpeg est nécessaire pour lire l'audio et extraire le son des vidéos ; `image
 
 ## Le modèle
 Placer le fichier `best_forasv_favc.pth` (environ 377 Mo, **non versionné dans Git**) dans ce dossier.
-Lien de téléchargement : *à compléter (Drive)*. Autre emplacement : variable d'environnement `MODEL_PATH`.
+Lien de téléchargement : *(https://drive.google.com/drive/folders/1f9fbENSJBB_2H8SCyAsZTDZJVB1KRJK0?usp=sharing)*. Autre emplacement : variable d'environnement `MODEL_PATH`.
 
 ## Lancer
 ```
